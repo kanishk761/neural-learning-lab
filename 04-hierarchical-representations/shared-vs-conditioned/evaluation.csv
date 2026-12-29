@@ -1,0 +1,7 @@
+model,n,target,classifier_input,mse_at_mu,accuracy
+hierarchical_cvae,360,character,pixels,0.010433390736579895,1.0
+hierarchical_cvae_learned_latents,360,character,pixels,0.010524190030992031,1.0
+shared_character_vae,360,character,mu,0.015911903232336044,1.0
+emnist_family_cvae,1200,family,none,0.03671785816550255,
+emnist_family_shared_vae,1200,family,mu,0.03841109946370125,0.7483333333333333
+emnist_shared_vae_trained,1200,character,mu,0.03853234648704529,0.8041666666666667

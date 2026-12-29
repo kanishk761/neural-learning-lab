@@ -1,0 +1,15 @@
+Train and test (125000, 784) (27766, 784)
+1 seconds 5.9
+Test MSE at mean, mean KL, mean sigma 0.05928303763923154 2.7698169 [0.12477367]
+5 seconds 23.4
+Test MSE at mean, mean KL, mean sigma 0.05187343495938739 3.4616497 [0.07312648]
+10 seconds 42.9
+Test MSE at mean, mean KL, mean sigma 0.04965169161862241 3.6052108 [0.05879388]
+14 seconds 63.0
+Test MSE at mean, mean KL, mean sigma 0.04909440046833766 3.6504145 [0.05448702]
+16 seconds 71.5
+Test MSE at mean, mean KL, mean sigma 0.04891399508741125 3.682465 [0.05465819]
+sigma quantiles [[0.01606556]
+ [0.04493355]
+ [0.1128144 ]]
+aggregate mean and std [-0.04905371] [1.4778466]

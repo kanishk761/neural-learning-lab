@@ -15,11 +15,7 @@ python composition.py
 python directions.py
 ```
 
-To retrain all 20 models, run the following command before evaluation. It overwrites weights in the working copy. Change 4 to the preferred number of worker processes. Each worker uses one BLAS thread. Numerical results may vary across platforms.
-
-```bash
-python train.py 4
-```
+The training step fits all 20 models. It overwrites weights in the working copy. Change 4 to the preferred number of worker processes. Each worker uses one BLAS thread. Numerical results may vary across platforms.
 
 To regenerate train.npz and test.npz, run the following step before training. Supply the directory containing the four original emnist-byclass train/test image and label IDX gzip files. The local subsets came from EMNIST ByClass. Dataset credit goes to Cohen, Afshar, Tapson and van Schaik, EMNIST, 2017. No font rendering is involved.
 

@@ -1,0 +1,6 @@
+accuracy, recall8 0.9684 0.918
+RMS spread, distinct 8-bit, predicted 8 count 0.46563705951721907 500 459
+RMS spread, distinct 8-bit, predicted 8 count 0.41918870984449164 512 466
+RMS spread, distinct 8-bit, predicted 8 count 0.4172550411908467 512 467
+RMS spread, distinct 8-bit, predicted 8 count 0.41119550342882516 512 464
+RMS spread, distinct 8-bit, predicted 8 count 7.186048589883623e-07 1 512

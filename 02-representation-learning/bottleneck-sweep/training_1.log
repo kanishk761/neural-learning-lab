@@ -1,0 +1,18 @@
+Epoch 1   online train MSE 0.086467
+Epoch 2   online train MSE 0.074161
+Epoch 3   online train MSE 0.072920
+Epoch 4   online train MSE 0.072319
+Epoch 5   online train MSE 0.072027
+Epoch 6   online train MSE 0.071819
+Epoch 7   online train MSE 0.071534
+Epoch 8   online train MSE 0.070877
+Epoch 9   online train MSE 0.070452
+Epoch 10   online train MSE 0.070227
+Epoch 11   online train MSE 0.069982
+Epoch 12   online train MSE 0.069896
+Epoch 13   online train MSE 0.069836
+Epoch 14   online train MSE 0.069776
+Epoch 15   online train MSE 0.069659
+Epoch 16   online train MSE 0.069620
+Parameters 202001
+Final test MSE 0.06967912887321538

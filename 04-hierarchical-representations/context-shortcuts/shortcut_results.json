@@ -1,0 +1,54 @@
+{
+  "experiment": "Synthetic image/context shortcut diagnostic",
+  "scope": "Classifiers on generated pixels and supplied binary context cues; not a VAE.",
+  "limitations": [
+    "Synthetic two-loop images only.",
+    "Context cues and targets are supplied, not discovered.",
+    "No mathematical reasoning, latent separation, or part discovery is demonstrated."
+  ],
+  "image_only_factorial_accuracy_upper_bound": 0.5,
+  "runs": [
+    {
+      "seed": 41,
+      "train_styles": 400,
+      "held_out_test_styles": 160,
+      "metrics": {
+        "biased_image_model_train_accuracy": 1.0,
+        "biased_image_model_matching_test_accuracy": 1.0,
+        "biased_image_model_swapped_pose_accuracy": 0.0,
+        "biased_image_model_factorial_test_accuracy": 0.5,
+        "balanced_image_model_factorial_test_accuracy": 0.5,
+        "balanced_image_plus_context_test_accuracy": 1.0
+      },
+      "seconds": 0.15392138700008218
+    },
+    {
+      "seed": 42,
+      "train_styles": 400,
+      "held_out_test_styles": 160,
+      "metrics": {
+        "biased_image_model_train_accuracy": 1.0,
+        "biased_image_model_matching_test_accuracy": 1.0,
+        "biased_image_model_swapped_pose_accuracy": 0.0,
+        "biased_image_model_factorial_test_accuracy": 0.5,
+        "balanced_image_model_factorial_test_accuracy": 0.5,
+        "balanced_image_plus_context_test_accuracy": 1.0
+      },
+      "seconds": 0.15128192599991053
+    },
+    {
+      "seed": 43,
+      "train_styles": 400,
+      "held_out_test_styles": 160,
+      "metrics": {
+        "biased_image_model_train_accuracy": 1.0,
+        "biased_image_model_matching_test_accuracy": 1.0,
+        "biased_image_model_swapped_pose_accuracy": 0.0,
+        "biased_image_model_factorial_test_accuracy": 0.5,
+        "balanced_image_model_factorial_test_accuracy": 0.5,
+        "balanced_image_plus_context_test_accuracy": 1.0
+      },
+      "seconds": 0.15236173700009203
+    }
+  ]
+}
